@@ -1,8 +1,8 @@
 {
   "files": {
-    "main.js": "/nsadili/10211_first_react_page/static/js/main.7b42b10f.js",
-    "index.html": "/nsadili/10211_first_react_page/index.html",
-    "main.7b42b10f.js.map": "/nsadili/10211_first_react_page/static/js/main.7b42b10f.js.map"
+    "main.js": "/10211_first_react_page/static/js/main.7b42b10f.js",
+    "index.html": "/10211_first_react_page/index.html",
+    "main.7b42b10f.js.map": "/10211_first_react_page/static/js/main.7b42b10f.js.map"
   },
   "entrypoints": [
     "static/js/main.7b42b10f.js"
